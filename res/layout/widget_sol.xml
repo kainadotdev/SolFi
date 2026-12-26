@@ -1,0 +1,8 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent">
+<ImageView android:id="@+id/w_photo" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY"/>
+<AdapterViewFlipper android:id="@+id/w_flip" android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="true" android:loopViews="true" android:flipInterval="5000" android:inAnimation="@animator/fade_in" android:outAnimation="@animator/fade_out"/>
+<LinearLayout android:id="@+id/w_box" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp">
+<TextView android:id="@+id/w_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textStyle="bold" android:shadowColor="#CC000000" android:shadowRadius="6"/>
+<TextView android:id="@+id/w_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#E6E6E4" android:textSize="12sp" android:shadowColor="#CC000000" android:shadowRadius="6"/>
+<TextView android:id="@+id/w_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="13sp" android:maxLines="3" android:ellipsize="end" android:shadowColor="#CC000000" android:shadowRadius="6"/>
+</LinearLayout></FrameLayout>
